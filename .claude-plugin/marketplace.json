@@ -1,0 +1,19 @@
+{
+  "name": "motion-reel",
+  "owner": {
+    "name": "Tuned Tech LLC",
+    "email": "support@motionreel.app"
+  },
+  "metadata": {
+    "description": "Motion Reel for Claude Code: schedule reels to Instagram, TikTok and YouTube Shorts, run Instagram comment-to-DM and read the stats."
+  },
+  "plugins": [
+    {
+      "name": "motion-reel",
+      "source": "./",
+      "description": "Connect Claude or any AI agent to schedule your reels to Instagram, TikTok and YouTube, answer comments and report the numbers. You approve every post.",
+      "homepage": "https://motionreel.app/agents",
+      "category": "marketing"
+    }
+  ]
+}
