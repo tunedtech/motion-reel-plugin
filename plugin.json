@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "motion-reel",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Connect Claude or any AI agent to schedule your reels to Instagram, TikTok and YouTube, answer comments and report the numbers. You approve every post.",
   "author": {
     "name": "Tuned Tech LLC",

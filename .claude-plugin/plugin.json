@@ -1,6 +1,7 @@
 {
   "name": "motion-reel",
-  "version": "1.0.1",
+  "displayName": "Motion Reel",
+  "version": "1.0.2",
   "description": "Connect Claude or any AI agent to schedule your reels to Instagram, TikTok and YouTube, answer comments and report the numbers. You approve every post.",
   "author": {
     "name": "Tuned Tech LLC",
@@ -10,6 +11,10 @@
   "homepage": "https://motionreel.app/agents",
   "repository": "https://github.com/tunedtech/motion-reel-plugin",
   "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://motionreel.app/agents",
+  "supportUrl": "https://motionreel.app/help",
   "privacyPolicyUrl": "https://motionreel.app/privacy",
+  "termsOfServiceUrl": "https://motionreel.app/terms",
   "keywords": ["instagram", "reels", "tiktok", "youtube shorts", "social media scheduler", "comment to dm", "post analytics", "marketing"]
 }

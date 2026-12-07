@@ -53,6 +53,19 @@ instead of signing in, is at [motionreel.app/agents](https://motionreel.app/agen
 - Help you make the reels on your own computer with HyperFrames, Remotion or Blender
   ([the guide](https://motionreel.app/skill/make.md)).
 
+## What it runs and sends
+
+The plugin has no hooks, scripts or local servers. It's one skill (instructions for your agent) and one remote MCP
+server, `https://motionreel.app/mcp`, which your app reaches after you sign in.
+
+- **To Motion Reel:** what you ask your agent to post or change: videos (a link, or a file your agent uploads to the
+  upload address Motion Reel gives it), captions, schedules, replies and DM text.
+- **From Motion Reel:** your connected accounts, your posts and their status, stats and comments.
+- **Onward:** Motion Reel publishes posts and sends replies and DMs through Instagram's, TikTok's and YouTube's official
+  APIs, and nowhere else. The skill also links to pages on motionreel.app that your agent may read.
+
+What Motion Reel keeps and for how long is in the [privacy policy](https://motionreel.app/privacy).
+
 ## More
 
 - Every rule, limit and failure: [motionreel.app/guide.md](https://motionreel.app/guide.md)
