@@ -30,6 +30,9 @@ Grok Bot, Cursor, Codex, GitHub Copilot, VS Code, Hermes Agent, OpenClaw and the
 [compatible clients](https://agent-plugins.org/compatible-clients). Add it the way your app adds plugins, then sign in
 to Motion Reel when it asks.
 
+In Hermes: `hermes plugins install tunedtech/motion-reel-plugin`, then `hermes plugins enable motion-reel`. Hermes asks
+you before each Motion Reel tool call, and never runs one where nobody can answer.
+
 **Anything else**
 
 Any MCP client that speaks Streamable HTTP works. The setup for each app, including the ones that use an API key
