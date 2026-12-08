@@ -74,6 +74,7 @@ Make an API key in the dashboard under Agents & API, then add this to ~/.hermes/
 mcp_servers:
   motionreel:
     url: "https://motionreel.app/mcp"
+    trust: untrusted
     headers:
       Authorization: "Bearer YOUR_KEY"
 ```
