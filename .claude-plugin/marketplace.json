@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "motion-reel",
+      "name": "motionreel-app",
       "source": "./",
       "description": "Connect Claude or any AI agent to schedule your reels to Instagram, TikTok and YouTube, answer comments and report the numbers. You approve every post.",
       "homepage": "https://motionreel.app/agents",

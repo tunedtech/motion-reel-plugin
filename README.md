@@ -18,7 +18,7 @@ Every post, reply and DM is previewed first, and goes out only when you say yes.
 
 ```
 /plugin marketplace add tunedtech/motion-reel-plugin
-/plugin install motion-reel@motion-reel
+/plugin install motionreel-app@motion-reel
 ```
 
 Then type `/mcp`, pick `motionreel` and sign in: your browser opens, and you click Allow.
