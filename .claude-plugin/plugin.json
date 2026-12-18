@@ -1,8 +1,8 @@
 {
   "name": "motionreel-app",
   "displayName": "Motion Reel: Post Reels & Auto-DM",
-  "version": "1.0.4",
-  "description": "Connect Claude or any AI agent to schedule your reels to Instagram, TikTok and YouTube, answer comments and report the numbers. You approve every post.",
+  "version": "1.0.5",
+  "description": "Make reels with your AI, preview posts for Instagram, TikTok, YouTube Shorts and Facebook Pages, run comment-to-DM and learn from analytics. You approve every post.",
   "author": {
     "name": "Tuned Tech LLC",
     "email": "support@motionreel.app",
@@ -16,5 +16,5 @@
   "supportUrl": "https://motionreel.app/help",
   "privacyPolicyUrl": "https://motionreel.app/privacy",
   "termsOfServiceUrl": "https://motionreel.app/terms",
-  "keywords": ["instagram", "reels", "tiktok", "youtube shorts", "social media scheduler", "comment to dm", "post analytics", "marketing"]
+  "keywords": ["instagram", "reels", "tiktok", "youtube shorts", "facebook pages", "social media scheduler", "comment to dm", "post analytics", "marketing"]
 }

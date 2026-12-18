@@ -1,17 +1,17 @@
 ---
 name: motion-reel
-description: Schedule short vertical videos to Instagram Reels, TikTok and YouTube Shorts, post Instagram carousels, run Instagram comment-to-DM and read reel stats through Motion Reel's MCP server. Use when the user wants to post or schedule a reel or Short, send a DM to everyone who comments a keyword, answer comments, or see how their reels did. Also when they want help making reels on their own computer (HyperFrames, Remotion or Blender), in any style.
+description: Plan and make short videos locally, then preview and schedule them to Instagram Reels, TikTok, YouTube Shorts and Facebook Pages with Motion Reel. Use for breakout research with Inspiration where available, hooks and scripts, HyperFrames, Remotion or Blender, Instagram carousels, comment replies, comment-to-DM on Instagram and Facebook Pages, and reel analytics.
 ---
 
 # Motion Reel
 
-Motion Reel (https://motionreel.app) schedules short vertical videos to Instagram Reels, TikTok and YouTube Shorts, turns Instagram comments into DMs and shows how each reel did. Your agent uses it through a hosted MCP server at https://motionreel.app/mcp, or the same actions as a REST API. It doesn't make videos on its servers.
+Motion Reel (https://motionreel.app) schedules short vertical videos to Instagram Reels, TikTok, YouTube Shorts and Facebook Pages, turns Instagram and Facebook Page comments into DMs and shows how each reel did. Your agent uses it through a hosted MCP server at https://motionreel.app/mcp, or the operations listed in the REST API. It doesn't make videos on its servers.
 
-The user needs a Motion Reel account: plans from $29 a month, each starting with 7 days free (https://motionreel.app/pricing). They connect their Instagram, TikTok and YouTube accounts themselves in the dashboard, with each platform's own login. You can't connect accounts for them.
+The user needs a Motion Reel account: plans from $29 a month, each starting with 7 days free (https://motionreel.app/pricing). They connect their accounts and Pages themselves in the dashboard, with each platform's own login. You can't connect accounts for them.
 
 ## Making videos
 
-When the user wants help making the videos, not only posting them, follow the guide at https://motionreel.app/skill/make.md. It runs on their own computer with the engine they pick (HyperFrames, Remotion or Blender), in any style, and works the same whether or not Motion Reel is connected yet. Posting and reading each video's numbers back need Motion Reel.
+To plan or make a reel, follow https://motionreel.app/skill/make.md. Render locally with HyperFrames, Remotion or Blender, even without a connection. Before pitching, check for Inspiration and use find_videos and get_video where available. Preview posts, get separate approval for comment-to-DM and learn from analytics.
 
 ## Connect
 
@@ -100,16 +100,23 @@ Once it's connected, call `whoami` to check which accounts you can use.
 
 ## How to work with it
 
-- Motion Reel schedules reels (vertical videos) to the user's connected Instagram accounts, YouTube channels (as Shorts) and TikTok accounts, and photo posts to Instagram and TikTok.
+- Motion Reel schedules videos to Instagram, TikTok, YouTube Shorts and Facebook Pages, and photos to Instagram and TikTok.
 - Start with whoami: it lists the accounts and their groups by id, the limits, and guide_url, a Markdown page with every rule and what each failure means. Never guess an account; if it's ambiguous, ask the user.
 - Nothing goes out without the user's yes. Every tool that posts, schedules, messages or touches a comment only previews unless confirm is true: show the user the preview (accounts, local_time, caption, or the exact DM or reply and who gets it), get a clear yes, then do what the result's next says. cancel_post, delete_automation and delete_media act at once and can't be undone: ask the user first.
 - To post: start_upload (url for a link to the file; size and type to send a file from a shell; neither for a page link the user opens on their phone), finish_upload unless it came back ready, then create_post with a new idempotency_key. Each post needs its own upload: files are deleted once posted.
 - Send when with the user's own offset and pass their timezone (ask if you don't know it). If they want to check a reel first, or haven't said when, save a draft (draft: true) and give them finish_at.
 - Some answers are the user's every time, never yours. YouTube: whether it's made for kids, and public, unlisted or private. TikTok: call tiktok_creator_info, then they choose a direct post or a TikTok draft (recommend the draft) and, for a direct post, who can see it and which interactions to allow; show its tiktok_declaration word for word.
 - After posting, get_post gives each account's status and link, and a failed account's fix: tell the user what it says. get_analytics shows how the reels are doing.
-- Comment-to-DM (Instagram) messages real people: whoami says whether an account is ready. When a result has problem, dm_hold, paused_because, stopped_because or ceiling_reached, tell the user what it says.
+- Comment-to-DM (Instagram and Facebook Pages) messages real people: whoami says whether an account is ready. When a result has problem, dm_hold, paused_because, stopped_because or ceiling_reached, tell the user what it says.
 
 ## Tools
+
+### Inspiration
+
+Search TikTok and Instagram for breakout videos in your niche. Check a creator's usual views and read the hook when a transcript is available. These two MCP tools use search credits in enabled workspaces.
+
+- `find_videos`: Find videos that are working
+- `get_video`: Read one video's numbers and words
 
 ### Post reels
 
@@ -143,7 +150,7 @@ How your reels did over any period: totals, each day, each account's numbers and
 
 ### Comment-to-DM
 
-Set up, change, pause and delete Instagram automations, and see what each one sent.
+Set up, change, pause and delete automations for Instagram and Facebook Pages, and see what each one sent.
 
 - `list_automations`: List comment-to-DM automations
 - `get_automation`: Get an automation
@@ -185,7 +192,7 @@ What's changed in Motion Reel lately, newest first, so your agent can tell you a
 
 ## REST API
 
-The same operations are at https://motionreel.app/api/v1, with the key in an `Authorization: Bearer` header. `GET /api/v1` lists every endpoint. Keep the key in an environment variable such as `MOTIONREEL_API_KEY`, never in code or in the chat.
+Check which operations are available at https://motionreel.app/api/v1, with the key in an `Authorization: Bearer` header. `GET /api/v1` lists every endpoint. Keep the key in an environment variable such as `MOTIONREEL_API_KEY`, never in code or in the chat.
 
 ## More
 
