@@ -15,8 +15,9 @@ paste examples or use **Copy for your AI** in Inspiration.
 This plugin gives your agent two things:
 
 - **The Motion Reel MCP server** at `https://motionreel.app/mcp` (Streamable HTTP).
-- **The `motion-reel` skill:** how to use the server well, from the first `whoami` to the stats. It's the same text
-  as [motionreel.app/SKILL.md](https://motionreel.app/SKILL.md).
+- **The `motion-reel` skill:** how to use the server well, from the first `whoami` to the stats. It's
+  [motionreel.app/SKILL.md](https://motionreel.app/SKILL.md) without the setup steps for each app, since the plugin
+  brings the server.
 
 Your agent shows a preview before posting. Approve a comment-to-DM automation separately before it starts sending replies.
 
@@ -58,8 +59,12 @@ instead of signing in, is at [motionreel.app/agents](https://motionreel.app/agen
 - Check each post's status on every account, with the reason and the fix if a platform refused it.
 - Read views, likes, shares and watch time for every post, and any reel's numbers.
 - Set up comment-to-DM on Instagram and Facebook Pages. Read and respond to comments.
-- Help you make the reels on your own computer with HyperFrames, Remotion or Blender
-  ([the guide](https://motionreel.app/skill/make.md)).
+- Give you the free guide to making reels on your own computer with HyperFrames, Remotion or Blender
+  ([the guide](https://motionreel.app/make-videos-with-claude)). Setting it up installs tools, so it's your step to start.
+
+What the server's tools can change: they publish and schedule posts, send DMs and comment replies, hide comments, and
+delete posts, uploads, comment-to-DM automations, groups of accounts and comments. Each one that posts, sends or
+replies shows you a preview and waits for your yes; your agent asks you before a delete, which acts at once.
 
 ## What it runs and sends
 

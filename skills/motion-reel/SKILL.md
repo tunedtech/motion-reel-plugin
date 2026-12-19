@@ -11,92 +11,11 @@ The user needs a Motion Reel account: plans from $29 a month, each starting with
 
 ## Making videos
 
-To plan or make a reel, follow https://motionreel.app/skill/make.md. Render locally with HyperFrames, Remotion or Blender, even without a connection. Before pitching, check for Inspiration and use find_videos and get_video where available. Preview posts, get separate approval for comment-to-DM and learn from analytics.
+Motion Reel doesn't make videos. If the user wants help making them on their own computer, give them the free making guide, https://motionreel.app/make-videos-with-claude: setting it up installs tools, so it's theirs to start. Before pitching, check for Inspiration and use find_videos and get_video where available. Preview posts, get separate approval for comment-to-DM and learn from analytics.
 
 ## Connect
 
-Add the MCP server at https://motionreel.app/mcp (Streamable HTTP). Apps that sign in open the user's browser, and the user signs in and clicks Allow. The others take an API key the user makes in the dashboard under Agents & API.
-
-### Claude Code
-
-Run this in a terminal. Then type /mcp in Claude Code, pick motionreel and sign in: your browser opens, and you click Allow.
-
-```
-claude mcp add --transport http motionreel https://motionreel.app/mcp
-```
-
-### Claude app
-
-In claude.ai or Claude Desktop, open Customize → Connectors, click + Add → Add custom connector and paste this URL. Then sign in and click Allow.
-
-```
-https://motionreel.app/mcp
-```
-
-### Codex
-
-Run these in a terminal. The second opens your browser to sign in. The Codex app and IDE extension pick it up too.
-
-```
-codex mcp add motionreel --url https://motionreel.app/mcp
-codex mcp login motionreel
-```
-
-### ChatGPT
-
-At chatgpt.com/plugins, click + and choose Add custom MCP server. Name it Motion Reel, paste this URL and click Create as a plugin. Then sign in and click Allow.
-
-```
-https://motionreel.app/mcp
-```
-
-### Grok
-
-Go to grok.com/connectors and click New Connector, then Custom. Paste this URL, then sign in and click Allow.
-
-```
-https://motionreel.app/mcp
-```
-
-### OpenClaw
-
-Make an API key in the dashboard under Agents & API, then run this in a terminal with your key in place of YOUR_KEY.
-
-```
-openclaw mcp set motionreel '{"url":"https://motionreel.app/mcp","transport":"streamable-http","headers":{"Authorization":"Bearer YOUR_KEY"}}'
-```
-
-### Hermes Agent
-
-Make an API key in the dashboard under Agents & API, then add this to ~/.hermes/config.yaml.
-
-```
-mcp_servers:
-  motionreel:
-    url: "https://motionreel.app/mcp"
-    trust: untrusted
-    headers:
-      Authorization: "Bearer YOUR_KEY"
-```
-
-### Cursor and other clients
-
-Make an API key in the dashboard under Agents & API, then add it to ~/.cursor/mcp.json. Other clients send it in an Authorization: Bearer header.
-
-```
-{
-  "mcpServers": {
-    "motionreel": {
-      "url": "https://motionreel.app/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_KEY"
-      }
-    }
-  }
-}
-```
-
-Once it's connected, call `whoami` to check which accounts you can use.
+The plugin brings the server. The user signs in to Motion Reel when their app asks; then call `whoami` to check which accounts you can use.
 
 ## How to work with it
 
@@ -180,7 +99,7 @@ Which accounts are connected, the video limits and a TikTok account's posting se
 
 ### Make the reels
 
-Get Motion Reel's free Claude Code skill, which writes, voices and renders short vertical videos, ready to post here.
+A link to Motion Reel's free guide to making short vertical videos on your own computer, ready to post here.
 
 - `get_free_skill`: Get the free guide to making reels
 
